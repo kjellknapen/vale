@@ -1,0 +1,34 @@
+version: '3'
+
+tasks:
+  default:
+    cmds:
+      - task --list
+
+  build:
+    desc: Build and sign dist/Vale.app
+    cmds:
+      - sh scripts/build.sh
+
+  dev:
+    desc: Build and open Vale
+    cmds:
+      - task: build
+      - open dist/Vale.app
+
+  install:
+    desc: Build and install Vale in Applications
+    cmds:
+      - task: build
+      - ditto dist/Vale.app /Applications/Vale.app
+      - codesign --verify --strict /Applications/Vale.app
+
+  check:
+    desc: Run Vale checks and verify the signed app build
+    cmds:
+      - sh scripts/check.sh
+
+  check:integrations:
+    desc: Build sibling apps and check their native menu bridges with disposable data
+    cmds:
+      - sh scripts/check-integrations.sh
