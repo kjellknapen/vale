@@ -27,4 +27,4 @@ Run `task install` to build and copy Vale to `/Applications/Vale.app`, then veri
 
 Rebuild and reopen the integrated app versions before using their controls. Their original icons hide while Vale is connected and return after its five-second lease expires. Quitting Vale does not quit apps or stop background work.
 
-See [menu bar behavior and setup](docs/features/menu-bar.md), [documentation](docs/README.md), and the [brand guide](brand-guide/README.md).
+See [menu bar behavior and setup](docs/features/menu-bar.md), [the shared Vale brand skill](docs/features/vale-brand.md), [documentation](docs/README.md), and the [brand guide](brand-guide/README.md).

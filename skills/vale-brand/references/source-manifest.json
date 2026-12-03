@@ -1,0 +1,32 @@
+{
+  "source_repository": "vale",
+  "source_directory": "brand-guide",
+  "reviewed_on": "2026-12-03",
+  "shared_spec": "SPEC 01 / V1.1",
+  "files": [
+    {
+      "path": "brand-guide/Main.dc.html",
+      "sha256": "eb424c727a9f8fe1e041ffb05c3e5014f2782a9b2ef68856f4996e95d6c7444c"
+    },
+    {
+      "path": "brand-guide/Cairn.dc.html",
+      "sha256": "af532ca3d3beddf6b9417aedc27086b7de8162e33b8f31a827711074b9f26801"
+    },
+    {
+      "path": "brand-guide/Rill.dc.html",
+      "sha256": "094aba3775e523e43e227fe4521f6f3d6e989398ee1ab776203029110fbe9e3e"
+    },
+    {
+      "path": "brand-guide/Strata.dc.html",
+      "sha256": "d3394514c508694a40fc51d81c98e74279d0f73ce57da43a31245ddcd1249c8b"
+    },
+    {
+      "path": "brand-guide/Cove.dc.html",
+      "sha256": "408e30d1622b9e54aa1b718f24fc2162a45ca693dd79ded548bc950c78738308"
+    },
+    {
+      "path": "brand-guide/CoveBoard.dc.html",
+      "sha256": "55bccaa6fc329a0f0c5cf61221c6df50f82bc3e48dee10131baf8d609daa8530"
+    }
+  ]
+}
